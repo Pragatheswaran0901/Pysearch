@@ -26,7 +26,8 @@ PySearch is a Python-based local text search engine that indexes text documents 
 
 Clone the repository:
 
-    git clone YOUR_REPOSITORY_URL
+    git clone git https://github.com/Pragatheswaran0901/Pysearch
+
 
 Install dependencies:
 
