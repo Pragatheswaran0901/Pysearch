@@ -1,0 +1,3 @@
+Python is a popular programming language.
+It is widely used in artificial intelligence,
+machine learning and web development.

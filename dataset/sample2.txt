@@ -1,0 +1,3 @@
+Data structures and algorithms are important
+for software engineering interviews.
+Searching and sorting are fundamental concepts.
